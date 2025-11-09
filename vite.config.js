@@ -3,7 +3,7 @@ const isCodeSandbox = 'SANDBOX_URL' in process.env || 'CODESANDBOX_HOST' in proc
 export default {
     root: 'src/',
     publicDir: '../static/',
-    base: '/ITE-18---Activity-4.2---Gucela/',
+    base: '/ITE-18-Act-4.2-Gucela/',
     server:
     {
         host: true,
